@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 게임의 navigator.vibrate() 가 WebView 에서 동작하려면 필요하다. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- INTERNET 은 넣지 않는다. 게임은 어디에도 접속하지 않고, 게임 파일은 WebViewAssetLoader 가 APK 에서 꺼내 준다. -->
+
+    <!-- allowBackup: 별과 기록이 새 기기로 이어진다(개인정보처리방침에 적어 둔다). -->
+    <application
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Shanghai">
+
+        <!-- configChanges: 회전·폴드 접힘/펼침·멀티윈도 크기 변경 때 Activity 를
+             재생성하지 않는다. 재생성되면 WebView 가 4MB HTML 을 다시 읽고
+             하던 판도 사라지므로(저장하지 않는다), 크기 변경은 WebView 의 resize 이벤트로만 넘긴다. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|density|uiMode|fontScale"
+            android:launchMode="singleTask"
+            android:resizeableActivity="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

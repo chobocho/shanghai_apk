@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat 없이 플랫폼 테마만 사용 (의존성·APK 크기 최소화).
+         windowBackground 를 게임의 바탕색으로 두어 HTML 로딩 전 흰 화면 번쩍임을 없앤다. -->
+    <style name="Theme.Shanghai" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night_blue</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

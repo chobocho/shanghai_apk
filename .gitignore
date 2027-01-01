@@ -1,0 +1,24 @@
+# Gradle / 빌드 산출물
+.gradle/
+build/
+# SDK 경로 등 개발 장비별 설정
+local.properties
+# 서명 키와 암호는 절대 커밋하지 않는다 (공개 저장소)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+keystore.properties
+.env
+.env.*
+google-services.json
+# 작업 기록은 이 PC 에만 둔다 (넘쳐서 나눈 것 포함)
+history*.html
+# IDE, 도구
+.idea/
+*.iml
+.kotlin/
+.claude/
+# GitHub 에서 받은 shanghai 의 사본 (sync_html.sh)
+.shanghai/

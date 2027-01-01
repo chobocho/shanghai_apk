@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 적응형 아이콘 (minSdk 26 이라 밀도별 PNG 대체본이 필요 없다).
+     두 겹 모두 tools/make_app_icon.py 가 게임의 로고에서 만든다 (432px = 108dp × 4). -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@mipmap/ic_launcher_background" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+</adaptive-icon>
