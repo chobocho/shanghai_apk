@@ -115,4 +115,4 @@ app/src/main/
 
 ## 개인정보처리방침
 
-원본은 [store/privacy_policy.md](store/privacy_policy.md) 입니다.
+https://chobocho.tistory.com/2461617 (원본은 [store/privacy_policy.md](store/privacy_policy.md))
